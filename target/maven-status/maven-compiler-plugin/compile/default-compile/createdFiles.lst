@@ -1,0 +1,5 @@
+com\universidad\tienda\repository\ProductoRepository.class
+com\universidad\tienda\controller\ProductoController.class
+com\universidad\tienda\model\Producto.class
+com\universidad\tienda\TiendaApplication.class
+com\universidad\tienda\service\ProductoServicio.class
