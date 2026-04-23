@@ -1,6 +1,6 @@
 # Unidad 5: Persistencia con Spring Data JPA
-**Estudiante:** [Tu Apellido]  
-**Repositorio:** apellido-post1-u5
+**Estudiante:** Alessandro Reyes 
+**Repositorio:** reyes-post1-u5
 
 ## 1. Arquitectura del Proyecto
 Se implementó una arquitectura en 4 capas siguiendo las mejores prácticas de Spring Boot:
